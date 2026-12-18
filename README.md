@@ -2,6 +2,12 @@
 
 Perio6 is a machine-learning approach to periodontitis surveillance using a partial-mouth examination. The R code uses clinical attachment loss (CAL) and probing pocket depth (PPD) measured at selected teeth to estimate moderate-or-severe and severe periodontitis. The generative classifier fits ordinal models for site-level measurements, imputes unobserved sites by Gibbs sampling, and applies periodontal case definitions to the completed measurements.
 
+Follow the fitted CAL and PPD models through sampling, validity checks and case classification. The [metrics helper](https://github.com/Lujun995/Perio6_Analyses_and_Results/blob/main/src/calculate_metrics2.R) used for evaluation lives in the companion analyses repository.
+
+[![Perio6 software architecture from site model fitting to participant scores and evaluation](docs/software.svg)](docs/software.svg)
+
+[Open the full-size software architecture](docs/software.svg)
+
 ## Repository contents
 
 | File | Purpose |
